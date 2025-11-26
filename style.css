@@ -1,0 +1,215 @@
+/* Google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@400;500;600;700;800&display=swap');
+
+/* Variable css */
+:root {
+    /* Colors */
+    --hue: 210;
+
+    --first-color: hsl(var(--hue), 76%, 53%);
+    --title-color: hsl(var(--hue), 4%, 26%);
+    --text-color: hsl(var(--hue), 4%, 38%);
+    --body-color: hsl(var(--hue), 4%, 99%);
+    --container-color: hsl(var(--hue), 4%, 95%);
+    --border-color: hsl(var(--hue), 4%, 91%);
+    --white-color: hsl(var(--hue), 4%, 100%);
+
+    /* Font family */
+    --body-font: 'Montserrat Alternates', sans-serif;
+
+    /* Font Sizes */
+    --h1-font-size: 3.5rem;
+    --h2-font-size: 3rem;
+    --h3-font-size: 1.5rem;
+    --large-font-size: 1.25rem;
+    --normal-font-size: 1rem;
+    --small-font-size: 0.875rem;
+    --smaller-font-size: 0.813rem;
+
+    /* Font Weight */
+    --weight-500: 500;
+    --weight-600: 600;
+    --weight-700: 700;
+    --weight-800: 800;
+
+    /* Base */
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body,
+    input,
+    textarea,
+    button {
+        font-family: var(--body-font);
+        font-size: var(--normal-font-size);
+        font-weight: var(--weight-500);
+    }
+
+    body {
+        /* background-color: var(--body-color); */
+        color: var(--text-color);
+    }
+
+    h1,
+    h2,
+    h3 {
+        color: var(--title-color);
+        font-weight: var(--weight-800);
+    }
+
+    ul {
+        list-style: none;
+    }
+
+    a {
+        text-decoration: none;
+    }
+
+    button,
+    input,
+    textarea {
+        background-color: transparent;
+        border: none;
+        outline: none;
+    }
+
+    p {
+        line-height: 1.75;
+    }
+
+    img {
+        display: block;
+        max-width: 100%;
+    }
+}
+
+/* navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5rem;
+    background-color: var(--first-color);
+    /* width: 100%; */
+}
+
+.menu {
+    display: flex;
+    gap: 10px;
+}
+
+.nav-icon {
+    display: none;
+}
+
+.logo>h3 {
+    font-size: var(--h3-font-size);
+    color: var(--white-color);
+}
+
+.menu li>a {
+    color: var(--white-color);
+    /* color: var(--text-color); */
+    font-family: 'Montserrat', arial;
+    font-size: var(--normal-font-size);
+    text-transform: capitalize;
+}
+
+/* Responsive */
+@media (max-width: 800px) {
+    .nav-icon {
+        display: block;
+        color: var(--white-color);
+    }
+
+    .logo {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-block: 0 2rem;
+    }
+
+    .navbar {
+        display: block;
+        width: 100%;
+    }
+
+    .menu {
+        flex-direction: column;
+        /* border: 1px solid red; */
+        height: 0;
+        overflow: hidden;
+    }
+
+    .show-menu {
+        transition: all .3s linear;
+        height: auto;
+    }
+
+    .gallery {
+        display: flex !important;
+        flex-direction: column;
+        justify-content: center;
+        padding: 2rem !important;
+    }
+
+}
+
+
+/* Main */
+.main-container {
+    display: block;
+}
+
+.grid {
+    display: grid;
+}
+
+.gallery {
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    /* align-items: center; */
+    min-height: 100vh;
+    gap: 3rem;
+    /* margin: 0 auto; */
+    padding: 5rem;
+}
+
+.gallery>li {
+    background-color: var(--container-color);
+    padding: 1rem;
+    height: auto;
+    cursor: pointer;
+    transition: background .3s;
+    width: 20rem;
+}
+
+.gallery>li:hover {
+    background-color: var(--border-color);
+}
+
+
+.gallery>li>img {
+    display: inline-block;
+    max-width: 100%;
+    height: auto;
+    vertical-align: middle;
+}
+
+.gallery>li,
+.gallery>li>img {
+    border-radius: 1rem;
+    margin-block: .5rem;
+}
+
+.gallery a {
+    color: var(--title-color);
+    letter-spacing: .5px;
+    font-size: var(--h3-font-size);
+    text-align: center;
+    display: block;
+    /* border: 1px solid red; */
+}

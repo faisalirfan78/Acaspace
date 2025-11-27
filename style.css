@@ -1,0 +1,144 @@
+/* import font roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --main-color: #ff7b00ea;
+    --seconde-color: #ffe0c3ea;
+    --title-color: #222;
+    --subtitle-color: #8d8d8d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Poppins, Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+    /* position: relative; */
+    /* border: 1px solid red; */
+    background-color: #222;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.border-1 {
+    border: 1px solid red;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+.section {
+    /* padding: 150px 0 0; */
+    /* min-height: 100vh; */
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 50px;
+    /* background-color: #8d8d8d; */
+
+    display: grid;
+    grid-template-columns: 5.5fr 5.5fr;
+    column-gap: 2rem;
+    position: relative;
+}
+
+.author {
+    background-color: white;
+    margin-block: 10rem;
+    padding-block: 2rem;
+    /* border: 1px solid red; */
+    height: auto;
+}
+
+.about-author,
+.btn-video {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+    column-gap: 1rem;
+}
+
+.about-author {
+    width: auto;
+    /* padding-right: 5rem; */
+}
+
+.btn-video {
+    /* border: 1px solid red; */
+    width: auto;
+    padding-left: 6rem;
+}
+
+.info-author {
+    /* border: 1px solid red; */
+    padding: .7rem;
+}
+
+.info-author>h3 {
+    display: inline;
+    font: Roboto, Arial;
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 22px;
+    letter-spacing: 0;
+}
+
+.info-author>i {
+    font-size: .8rem;
+}
+
+button {
+    background-color: rgba(211, 211, 211, 0.5);
+
+    padding: 10px 16px 10px 15px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    border: none;
+
+}
+
+.join-author,
+.join-author>a {
+    color: black;
+    /* background-color: white; */
+}
+
+.join-author>a,
+.subscribe-author>a {
+    font: Roboto, Arial;
+    font-weight: 500;
+    font-size: .9rem;
+}
+
+.subscribe-author,
+.subscribe-author>a {
+    background-color: black;
+    color: white;
+}
+
+/* btn-video */
+.btn-likes {
+    display: flex;
+    align-items: center;
+    background-color: rgba(211, 211, 211, 0.5) !important;
+    border-radius: 18px;
+}
